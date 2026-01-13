@@ -196,6 +196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: mapvl3
       objectReference: {fileID: 0}
+    - target: {fileID: 4235094114054302161, guid: 7f5d7a5688793384588999bf5baf3d29, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4298453254134750995, guid: 7f5d7a5688793384588999bf5baf3d29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 838.9947
@@ -234,6 +238,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4298453254134750995, guid: 7f5d7a5688793384588999bf5baf3d29, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5420631409218328653, guid: 7f5d7a5688793384588999bf5baf3d29, type: 3}
+      propertyPath: m_ColliderPaths.Array.size
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
